@@ -1,0 +1,110 @@
+<resources>
+
+    <string name="app_name">Atajos de Google</string>
+    <string name="app_manager">Gestor</string>
+    <string name="app_manager_shortcuts">Gestor de atajos</string>
+    <string name="app_library">Biblioteca</string>
+
+    <string name="pref_expandable_search">Atajos de búsqueda</string>
+    <string name="pref_expandable_manager">Atajos de gestores</string>
+    <string name="pref_expandable_shopping">Atajos de Shopping</string>
+    <string name="pref_expandable_games">Atajos de juegos</string>
+    <string name="pref_expandable_others">Otros atajos</string>
+
+    <string name="pref_category_shortcuts_settings">Configuración de atajos</string>
+    <string name="pref_category_other">Otros</string>
+    <string name="pref_category_about">Acerca de</string>
+
+    <string name="pref_version">Versión</string>
+    <string name="pref_developer">Desarrollador</string>
+    <string name="pref_source_code">Repositorio con el código fuente</string>
+
+    <string name="pref_shortcut_enabled">Atajo en el lanzador activado</string>
+    <string name="pref_shortcut_disabled">Atajo en el lanzador desactivado</string>
+
+    <string name="pref_device_game_manager">Administrador de juegos del dispositivo</string>
+    <string name="pref_device_game_manager_summary">Utiliza el administrador de juegos del dispositivo para iniciar juegos en lugar de la carpeta de Google Play Games</string>
+
+    <string name="pref_shortcut_root_mode">Utilice root para los atajos</string>
+    <string name="pref_shortcut_root_mode_summary">Utilice el acceso root para abrir actividades no exportadas o inaccesibles en ciertos atajos</string>
+
+    <string name="pref_show_manager">Mostrar gestor en lanzador</string>
+    <string name="pref_show_manager_summary">Para acceder a gestor cuando esté oculta, presione el atajo en el panel de configuración rápida</string>
+
+    <string name="pref_add_shortcut_tile">Añadir atajo al panel de configuración rápida</string>
+
+    <string name="pref_theme">Tema</string>
+
+    <string name="pref_digital_assistant_shortcut">Acceso directo al asistente digital</string>
+
+    <string name="pref_tile_shortcut">Atajo del panel de configuración rápida</string>
+
+    <string name="pref_setup_digital_assistant">Configurar asistente digital</string>
+    <string name="pref_setup_digital_assistant_summary">Establecer Atajos de Google como la aplicación de asistente digital predeterminada</string>
+
+    <string name="pref_used_library">Bibliotecas</string>
+    <string name="pref_used_library_summary">Licencias de código abierto</string>
+
+    <string name="password_manager">Contraseñas</string>
+    <string name="music_search">Buscar música</string>
+    <string name="weather">Tiempo</string>
+    <string name="games">Juegos</string>
+    <string name="assistant">Asistente</string>
+    <string name="lens">Lens</string>
+    <string name="quick_share">Quick Share</string>
+    <string name="files">Archivos</string>
+    <string name="incognito">Incógnito</string>
+    <string name="search">Buscar</string>
+    <string name="collections">Colecciones</string>
+    <string name="shopping">Shopping</string>
+    <string name="travel">Viajes</string>
+    <string name="finance">Finanzas</string>
+    <string name="scanner">Escáner</string>
+
+    <string name="cricket">Críquet</string>
+    <string name="minesweeper">Buscaminas</string>
+    <string name="pacman">PAC-MAN</string>
+    <string name="snake">Snake</string>
+    <string name="solitaire">Solitario</string>
+
+    <string name="history_shortcut">Historial</string>
+    <string name="settings_shortcut">Ajustes</string>
+    <string name="explore_shortcut">Explorar</string>
+    <string name="flight_shortcut">Vuelos</string>
+    <string name="hotel_shortcut">Hoteles</string>
+
+    <string name="google_not_found">Actividad no encontrada. Instale o active Google App</string>
+    <string name="play_games_not_found">Actividad no encontrada. Instale o active Google Play Games</string>
+    <string name="play_services_not_found">Actividad no encontrada. Por favor, instale o active Google Play Services</string>
+    <string name="play_store_not_found">Actividad no encontrada. Instale o active Google Play Store</string>
+    <string name="browser_not_found">Navegador no encontrado. Instale o active su navegador</string>
+    <string name="game_manager_not_found">El administrador de juegos no es compatible con este dispositivo</string>
+    <string name="files_not_found">Archivos no compatibles con este dispositivo</string>
+    <string name="root_access_error">Conceder primero el permiso de root</string>
+
+    <string name="tile_added_success">Añadido con éxito a las configuración rápida</string>
+    <string name="tile_already_added">Ya está añadido a las configuración rápida</string>
+
+    <string name="theme_select">Seleccionar tema</string>
+
+    <string name="theme_system">Predeterminado del sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+
+    <string name="update_checker_button">Comprobar actualizaciones</string>
+    <string name="update_checker_download_button">Descargar</string>
+
+    <string name="update_checker_no_update">No hay actualizaciones disponibles</string>
+    <string name="update_checker_update_available">Nueva actualización disponible: %s</string>
+    <string name="update_checker_no_internet">Sin conexión a internet</string>
+    <string name="update_checker_generic_error">Algo salió mal. Por favor, intenta de nuevo más tarde</string>
+
+    <string name="digital_assistant_setup_title">Aplicación de asistente digital predeterminada</string>
+    <string name="digital_assistant_setup_message">En los ajustes, selecciona <b>Atajos de Google</b> como tu aplicación de asistente digital predeterminada para iniciar rápidamente el atajo seleccionado mediante gestos del dispositivo, botones y más…</string>
+    <string name="digital_assistant_setup_button">Establecer como predeterminado</string>
+
+    <string name="shortcut_open">Abrir atajo</string>
+    <string name="shortcut_select">Seleccionar acceso directo</string>
+    <string name="shortcut_disabled">No se puede iniciar. activa este atajo en el gestor primero</string>
+    <string name="shortcut_invalid">Acceso directo seleccionado no válido</string>
+</resources>

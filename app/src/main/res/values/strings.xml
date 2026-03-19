@@ -1,0 +1,114 @@
+<resources>
+
+    <string name="app_name">Google Shortcuts Launcher</string>
+    <string name="app_manager">Manager</string>
+    <string name="app_manager_shortcuts">Shortcuts manager</string>
+    <string name="app_library">Library</string>
+
+    <string name="pref_expandable_search">Search shortcuts</string>
+    <string name="pref_expandable_manager">Managers shortcuts</string>
+    <string name="pref_expandable_shopping">Shopping shortcuts</string>
+    <string name="pref_expandable_games">Games shortcuts</string>
+    <string name="pref_expandable_others">Others shortcuts</string>
+
+    <string name="pref_category_shortcuts_settings">Shortcuts settings</string>
+    <string name="pref_category_other">Others</string>
+    <string name="pref_category_about">About</string>
+
+    <string name="pref_wstxda" translatable="false">WSTxda</string>
+    <string name="pref_github" translatable="false">GitHub</string>
+    <string name="pref_version">Version</string>
+    <string name="pref_developer">Developer</string>
+    <string name="pref_source_code">Source code repository</string>
+
+    <string name="pref_shortcut_enabled">Shortcut launcher enabled</string>
+    <string name="pref_shortcut_disabled">Shortcut launcher disabled</string>
+
+    <string name="pref_device_game_manager">Device game manager</string>
+    <string name="pref_device_game_manager_summary">Use the device game manager to launch games instead of the Google Play Games folder</string>
+
+    <string name="pref_shortcut_root_mode">Use root for shortcuts</string>
+    <string name="pref_shortcut_root_mode_summary">Use root access to open non-exported or otherwise inaccessible activities in certain shortcuts</string>
+
+    <string name="pref_show_manager">Show manager in launcher</string>
+    <string name="pref_show_manager_summary">To access manager when hidden, press the shortcut qs tile in quick settings panel</string>
+
+    <string name="pref_version_number" translatable="false">%s</string>
+
+    <string name="pref_add_shortcut_tile">Add shortcut tile in quick settings panel</string>
+
+    <string name="pref_theme">Theme</string>
+
+    <string name="pref_digital_assistant_shortcut">Digital assistant shortcut</string>
+
+    <string name="pref_tile_shortcut">Quick settings tile shortcut</string>
+
+    <string name="pref_setup_digital_assistant">Setup digital assistant</string>
+    <string name="pref_setup_digital_assistant_summary">Set Google Shortcuts Launcher as default digital assistant app</string>
+
+    <string name="pref_used_library">Libraries</string>
+    <string name="pref_used_library_summary">Open source licenses</string>
+
+    <string name="password_manager">Passwords</string>
+    <string name="music_search">Music search</string>
+    <string name="weather">Weather</string>
+    <string name="games">Games</string>
+    <string name="assistant">Assistant</string>
+    <string name="lens">Lens</string>
+    <string name="quick_share">Quick Share</string>
+    <string name="files">Files</string>
+    <string name="incognito">Incognito</string>
+    <string name="search">Search</string>
+    <string name="collections">Collections</string>
+    <string name="shopping">Shopping</string>
+    <string name="travel">Travels</string>
+    <string name="finance">Finances</string>
+    <string name="scanner">Scanner</string>
+
+    <string name="cricket">Cricket</string>
+    <string name="minesweeper">Minesweeper</string>
+    <string name="pacman">PAC-MAN</string>
+    <string name="snake">Snake</string>
+    <string name="solitaire">Solitaire</string>
+
+    <string name="history_shortcut">History</string>
+    <string name="settings_shortcut">Settings</string>
+    <string name="explore_shortcut">Explore</string>
+    <string name="flight_shortcut">Flights</string>
+    <string name="hotel_shortcut">Hotels</string>
+
+    <string name="google_not_found">Activity not found. Please install or enable Google App</string>
+    <string name="play_services_not_found">Activity not found. Please install or enable Google Play Services</string>
+    <string name="play_games_not_found">Activity not found. Please install or enable Google Play Games</string>
+    <string name="play_store_not_found">Activity not found. Please install or enable Google Play Store</string>
+    <string name="browser_not_found">No browser found, Please install or enable your browser</string>
+    <string name="game_manager_not_found">Game manager not supported in this device</string>
+    <string name="files_not_found">Files not supported in this device</string>
+    <string name="root_access_error">Grant root permission first</string>
+
+    <string name="tile_added_success">Successfully added to quick settings</string>
+    <string name="tile_already_added">Already added to quick settings</string>
+
+    <string name="theme_select">Select theme</string>
+
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="update_checker_button">Check updates</string>
+    <string name="update_checker_download_button">Download</string>
+
+    <string name="update_checker_no_update">No update available</string>
+    <string name="update_checker_update_available">New update available: %s</string>
+    <string name="update_checker_no_internet">No internet connection</string>
+    <string name="update_checker_generic_error">Something went wrong. Please try again later</string>
+
+    <string name="digital_assistant_setup_title">Default digital assistant app</string>
+    <string name="digital_assistant_setup_message">In the settings, select <b>Google Shortcuts Launcher</b> as your default digital assistant app to quickly launch your selected shortcut using device gestures, buttons and more…</string>
+    <string name="digital_assistant_setup_button">Set as default</string>
+
+    <string name="shortcut_open">Open shortcut</string>
+    <string name="shortcut_select">Select shortcut</string>
+    <string name="shortcut_disabled">Unable to launch, enable this shortcut in manager first</string>
+    <string name="shortcut_invalid">Invalid shortcut selected</string>
+</resources>
