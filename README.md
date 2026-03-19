@@ -3,7 +3,7 @@
 <details>
   <summary>Screenshots</summary>
 
-![Screenshot](https://raw.githubusercontent.com/shubham230523/QuickLauncher/main/images/Screenshots.png)
+![Screenshot](https://raw.githubusercontent.com/shubham230523/QuickLauncher/images/Screenshots.png)
 
 </details>
 
